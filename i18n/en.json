@@ -784,6 +784,13 @@
     "chairman": "Chairman",
     "dailyTask": "Daily Task",
     "meetings": "Meetings",
-    "noChannels": "No Channels Found"
+    "noChannels": "No Channels Found",
+    "messages": "Messages",
+    "messageHere": "Message here",
+    "reply": "reply",
+    "replies": "replies",
+    "fileName": "File Name Here",
+    "viewImage": "View Image",
+    "downloadFile": "Download File"
   }
 }

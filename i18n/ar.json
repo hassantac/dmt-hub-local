@@ -781,6 +781,13 @@
     "chairman": "رئيس القطاع",
     "dailyTask": "المهام اليومية",
     "meetings": "الاجتماعات",
-    "noChannels": "لم يتم العثور على قنوات"
+    "noChannels": "لم يتم العثور على قنوات",
+    "messages": "الرسائل",
+    "messageHere": "اكتب رسالة هنا",
+    "reply": "رد",
+    "replies": "ردود",
+    "fileName": "اسم الملف هنا",
+    "viewImage": "عرض الصورة",
+    "downloadFile": "تحميل الملف"
   }
 }
