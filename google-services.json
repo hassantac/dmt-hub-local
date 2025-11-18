@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1068708718065",
+    "project_id": "dmt-hub-test",
+    "storage_bucket": "dmt-hub-test.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068708718065:android:a8f927ee77b39d4457d050",
+        "android_client_info": {
+          "package_name": "ae.gov.dmt.test.dmthub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4C-3s9cz1IUF090sdH0lYIF1nJbYwUiU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
